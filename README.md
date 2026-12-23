@@ -42,8 +42,3 @@ Both commands:
 - Generate synthetic Lorenz trajectories.
 - Train for a few epochs.
 - Print train/val losses with **total / data / physics** components.
-
-### Notes
-
-This is a **minimal scaffold** intended for physics-informed long-horizon forecasting research. It is deliberately small, readable, and free of heavy frameworks so you can quickly prototype new loss terms, model variants, or benchmarking setups. Plotting and logging are intentionally left out to keep the core loop focused and runnable in a short time window.
-
